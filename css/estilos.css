@@ -138,6 +138,24 @@ header{
     border-radius: 10px;
 }
 
+.nosotros h3{
+    color: var(--rojo-oscuro);
+    margin-top: 25px;
+    margin-bottom: 8px;
+    padding-left: 10px;
+    border-left:  6px solid var(--rojo);
+}
+
+.nosotros ul{
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+.nosotros li{
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
 #form-vacante label{
     display: block;
     margin-top: 15px;
