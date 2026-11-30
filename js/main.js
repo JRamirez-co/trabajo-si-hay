@@ -8,12 +8,13 @@ function mostrarVacantes(filtro) {
     for (const vacante of vacantes) {
         if (filtro === "Todas" || vacante.tipo === filtro) {
             contenedor.innerHTML += ` <article class="tarjeta"> 
-            <h3>${vacante.puesto}</h3>	
-            <p>${vacante.negocio} - ${vacante.barrio}</p>	
-            <p>${vacante.jornada}</p>	
-            <p>Pago: ${vacante.pago} por día</p>
-            <p>${vacante.direccion}</p>
-            <p>${vacante.horaEntrada} - ${vacante.horaSalida}</p>
+            <h3>Cargo: ${vacante.puesto}</h3>	
+            <p><strong>Nombre del negocio: </strong>${vacante.negocio}</p>
+            <p><strong>Barrio: </strong>${vacante.barrio}</p>
+            <p><strong>Días laborales: </strong>${vacante.jornada}</p>	
+            <p><strong>Pago: </strong>${vacante.pago} por día</p>
+            <p><strong>Dirección: </strong>${vacante.direccion}</p>
+            <p><strong>Horario Laboral: </strong>${vacante.horaEntrada} - ${vacante.horaSalida}</p>
             </article> `;
         }
     }
