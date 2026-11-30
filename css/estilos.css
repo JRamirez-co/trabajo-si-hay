@@ -163,19 +163,24 @@ header{
 }
 
 #form-vacante input, #form-vacante select{
+    border: 2px solid var(--amarillo);
     width: 100%;
     padding: 10px;
-    border: 1px solid var(--texto);
     border-radius: 10px;
 }
 
+#form-vacante input:focus, #form-vacante select:focus{
+    border-color: var(--rojo);
+    outline: none;
+}
+
 #form-vacante{
-    background-color: var(--blanco);
+    background-color: var(--amarillo);
     padding: 25px;
     margin: 20px auto;
     max-width: 500px;
     border-radius: 10px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 0 0 6px var(--rojo-oscuro), 0 0 0 14px var(--rojo);
 }
 
 #form-vacante button{
